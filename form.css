@@ -1,0 +1,49 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+body {
+  background-image: linear-gradient(skyblue, lightpink);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+label {
+  font-size: 20px;
+  color: white;
+}
+
+.item {
+  display: flex;
+  align-items: start;
+  gap: 10px;
+}
+#gender {
+  display: flex !important;
+  /* flex-direction: column; */
+  justify-content: start !important;
+  align-items: center;
+  justify-items: center;
+  gap: 10px;
+}
+#gender > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+
+@media screen and (max-width: 776px) {
+  .item {
+    display: grid;
+  }
+  .row {
+    display: grid !important;
+  }
+  .col-4 {
+    width: 100%!important;
+  }
+}

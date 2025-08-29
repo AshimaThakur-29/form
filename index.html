@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="form.css" rel="stylesheet" />
+    <link href="../form/bot.min.css" rel="stylesheet" />
+    <link href="../form/bot.bundle.min.js" />
+  </head>
+  <body>
+    <h1>STUDENT REGISTRATION FORM USING TABLE IN HTML</h1>
+    <div class="main">
+      <div class="row">
+        <div class="col-12">
+          <form>
+            <div class="row">
+              <div class="col-4">
+                <label>Name:</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="fname"
+                  placeholder="enter your name"
+                />
+              </div>
+              <div class="col-4">
+                <label>Last Name:</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="lname"
+                  placeholder="enter your last name"
+                />
+              </div>
+              <div class="col-4">
+                <label>Email ID:</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  name="ID"
+                  placeholder="enter your email id"
+                />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-4">
+                <label>Mobile Number:</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  name="number"
+                  placeholder="enter your number"
+                />
+              </div>
+              <div class="col-4" id="gender">
+                <div>
+                  <label>Gender:</label>
+                </div>
+                <div>
+                  <input
+                    type="radio"
+                    class="form-check-input"
+                    name="gender"
+                    value="male"
+                  />
+                  <label>male</label>
+                  <input
+                    type="radio"
+                    class="form-check-input"
+                    name="gender"
+                    value="female"
+                  />
+                  <label>female</label>
+                </div>
+              </div>
+              <div class="col-4"></div>
+            </div>
+            <div class="row">
+              <div class="col-4">
+                <label>Date Of Birth (DOB)</label>
+                <input type="datetime-local" class="form-control" name="date" />
+              </div>
+              <div class="col-4">
+                <label>Country:</label>
+                <select
+                  class="form-select"
+                  id="country"
+                  name="Countrylist"
+                  form="Countryform"
+                >
+                  <option value="India">India</option>
+                  <option value="Canada">Canada</option>
+                  <option value="Japan">Japan</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Germany">Germany</option>
+                  <option value="Iran">Iran</option>
+                  <option value="America">America</option>
+                  <option value="china">china</option>
+                </select>
+              </div>
+              <div class="col-4">
+                <label>City:</label>
+                <select
+                  class="form-select"
+                  id="city"
+                  name="citylist"
+                  form="cityform"
+                >
+                  <option value="chandigarh">Chandigarh</option>
+                  <option value="Jalandhar">Jalandhar</option>
+                  <option value="Pathonkot">Pathonkot</option>
+                  <option value="kharar">kharar</option>
+                  <option value="chamba">chamba</option>
+                  <option value="jaipur">jaipur</option>
+                  <option value="shimla">shimla</option>
+                  <option value="Kathua"></option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-4">
+                <label>Pin Code:</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="pin code"
+                  placeholder="enter your pin code"
+                />
+              </div>
+              <div class="col-4">
+                <label>Adress:</label><br />
+                <textarea class="form-control"></textarea><br />
+              </div>
+              <div class="col-4">
+                <label>State:</label>
+                <select
+                  class="form-select"
+                  id="State"
+                  name="Statelist"
+                  form="Stateform"
+                >
+                  <option value="Punjab">Punjab</option>
+                  <option value="Himachal">Himachal</option>
+                  <option value="Jammu&Kashmir">Jammu&Kashmir</option>
+                  <option value="Kerala">Kerala</option>
+                  <option value="Goa">Goa</option>
+                  <option value="Uttar-pardesh">Uttar-pardesh</option>
+                  <option value="Assam">Assam</option>
+                  <option value="mumbai">mumbai</option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <div class="item">
+                  <div>
+                    <label>Qualification: </label>
+                  </div>
+                  <div>
+                    <div class="box">
+                      <input
+                        type="checkbox"
+                        class="form-check-input"
+                        id="school"
+                        name="10th"
+                        value="school"
+                      />
+                      <label>High School (10th)</label>
+                    </div>
+                    <div class="box">
+                      <input
+                        type="checkbox"
+                        class="form-check-input"
+                        id="school"
+                        name="12th"
+                        value="school"
+                      />
+                      <label>Higher School(12th)</label>
+                    </div>
+                    <div class="box">
+                      <input
+                        type="checkbox"
+                        class="form-check-input"
+                        id="college"
+                        name="Graduation"
+                        value="Bachelors"
+                      />
+                      <label>Graduation(Bachelors)</label>
+                    </div>
+                    <div class="box">
+                      <input
+                        type="checkbox"
+                        class="form-check-input"
+                        id="college"
+                        name="Master"
+                        value="master"
+                      />
+                      <label>Post Graduation(Master)</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
